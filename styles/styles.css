@@ -1,0 +1,49 @@
+.navbar {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: #fff !important;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: #f8f9fa !important;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.form-control {
+  border-radius: 30px;
+  padding-left: 1.2rem;
+}
+
+.btn-search {
+  border-radius: 50%;
+  padding: 0.45rem 0.6rem;
+  margin-left: 0.5rem;
+  background-color: #ffc107;
+  border: none;
+  color: #212529;
+  transition: 0.3s;
+}
+
+.btn-search:hover {
+  background-color: #ffca2c;
+  transform: scale(1.05);
+}
+.d-flex {
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+.btn {
+  text-align: center;
+}
